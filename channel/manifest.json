@@ -2,7 +2,7 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.267",
-  "revision": 15,
+  "revision": 16,
   "files": [
     {
       "path": "mods/[neoforge]ctov-1.21.1-3.6.4.jar",
@@ -843,6 +843,60 @@
       "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
       "size": 110203,
       "url": "https://edge.forgecdn.net/files/8245/230/FA%2BPlayer-v1.1.zip"
+    },
+    {
+      "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+      "sha256": "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b",
+      "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+      "size": 411934
+    },
+    {
+      "path": "mods/artifacts-neoforge-13.2.5.jar",
+      "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
+      "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
+      "size": 1086922
+    },
+    {
+      "path": "mods/curious_armor_stands-8.0.1.jar",
+      "sha256": "3697b57b86bcdec9d67c528a18c6742efe8b7089f22f651565b1b814a13e10bb",
+      "url": "https://cdn.modrinth.com/data/jR6HKqHv/versions/rTyE3mkX/curious_armor_stands-8.0.1.jar",
+      "size": 12491
+    },
+    {
+      "path": "mods/relics_artifacts-neoforge-1.0.6+mc1.21.1.jar",
+      "sha256": "1d0620067c85b045c7d50d283b2aa6cb97322c0aa4bc5533a8511a125cb79618",
+      "url": "https://cdn.modrinth.com/data/Ny4hiPCS/versions/VOeRUMYE/relics_artifacts-neoforge-1.0.6%2Bmc1.21.1.jar",
+      "size": 5730275
+    },
+    {
+      "path": "mods/suppsquared-neoforge-1.21-1.2.18.jar",
+      "sha256": "df0757828d562557e69bf00cdd43532193e292069303b8c1f47216d759c31e0c",
+      "url": "https://cdn.modrinth.com/data/dCCkNFwE/versions/1uYFhgHN/suppsquared-neoforge-1.21-1.2.18.jar",
+      "size": 752062
+    },
+    {
+      "path": "mods/sophisticatedstorage-1.21.1-1.5.77.1982.jar",
+      "sha256": "21e9487fbba2d34b74f2485b01b0e49bc40029cbddaa0868973af5058db503cc",
+      "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/nBVPkZX4/sophisticatedstorage-1.21.1-1.5.77.1982.jar",
+      "size": 1823927
+    },
+    {
+      "path": "mods/FramedBlocks-10.6.3.jar",
+      "sha256": "4c2d7de3bee56eb2d0e4e336734c7fc15fcbeb4f20cfc320e747722386f61b66",
+      "url": "https://cdn.modrinth.com/data/wbgfS34j/versions/5g0Yxvfb/FramedBlocks-10.6.3.jar",
+      "size": 4306766
+    },
+    {
+      "path": "mods/culturaldelights-1.21.1-0.19.8.jar",
+      "sha256": "3d9a370d90faa6d9e9437f6aefd87158fa8890ef60a16037b565fe3d4f2e77fc",
+      "url": "https://cdn.modrinth.com/data/YttyNOFA/versions/LYCtSz7r/culturaldelights-1.21.1-0.19.8.jar",
+      "size": 1004043
+    },
+    {
+      "path": "mods/dillon-snowplacement-1.0.0.jar",
+      "sha256": "76c38f6034c79a904e607f0e3679776de38b5f5112bcc0c97953138aa0b24182",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v0.0.16/dillon-snowplacement-1.0.0.jar",
+      "size": 1750
     }
   ],
   "launcher": {
