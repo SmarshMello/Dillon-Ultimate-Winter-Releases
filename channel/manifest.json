@@ -2,13 +2,13 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.267",
-  "revision": 20,
+  "revision": 21,
   "files": [
     {
       "path": "config/ultimatewinter/announcement.json",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.0/announcement.json",
-      "size": 442,
-      "sha256": "8cfeef5dad1c21f77b6ade2d5475498a6526db11de8c0fbdb3ce047406eb26d4"
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.1/announcement.json",
+      "size": 384,
+      "sha256": "c4722566caa267e6063ef674efc4476c8b37782df32e732fe65967573481e71b"
     },
     {
       "path": "mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
@@ -309,6 +309,12 @@
       "sha256": "d4f9576b6593db9486a89d35c1d84c31ee89141d99dbae2aa470350ab53c4e09",
       "url": "https://cdn.modrinth.com/data/joEfVgkn/versions/PV8oLZ1q/carryon-neoforge-1.21.1-2.2.6.13.jar",
       "size": 361486
+    },
+    {
+      "path": "mods/charginggadgets-1.14.1.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.1/charginggadgets-1.14.1.jar",
+      "size": 67206,
+      "sha256": "411bae6c95c1c4ab19e0431785341dabe39b6eaf5f132abd00514264243ba2ac"
     },
     {
       "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
@@ -941,10 +947,10 @@
       "size": 48947
     },
     {
-      "path": "mods/ultimatewinter-announcement-1.8.0.jar",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.0/ultimatewinter-announcement-1.8.0.jar",
-      "size": 16250709,
-      "sha256": "b21217e2c4a2b26bc03e09e9e9aa8e0d1cc67c7e1c723181f2b7a7f1965b0aaa"
+      "path": "mods/ultimatewinter-announcement-1.8.1.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.1/ultimatewinter-announcement-1.8.1.jar",
+      "size": 18303728,
+      "sha256": "83a5a001d045c6bd497464c630ed90f4277ac7ca1805842bf72dbbc7121f9bb8"
     },
     {
       "path": "mods/veinminer-neoforge-2.14.0+1.21.1.jar",
@@ -1206,6 +1212,7 @@
     ]
   },
   "removedFiles": [
-    "mods/ultimatewinter-announcement-1.7.1-r2.jar"
+    "mods/ultimatewinter-announcement-1.7.1-r2.jar",
+    "mods/ultimatewinter-announcement-1.8.0.jar"
   ]
 }
