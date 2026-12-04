@@ -2,14 +2,8 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.267",
-  "revision": 21,
+  "revision": 22,
   "files": [
-    {
-      "path": "config/ultimatewinter/announcement.json",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.1/announcement.json",
-      "size": 384,
-      "sha256": "c4722566caa267e6063ef674efc4476c8b37782df32e732fe65967573481e71b"
-    },
     {
       "path": "mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
       "sha256": "a24674330b8de59a02e0ebe4dd81fcff15d90e8c1cdcc32980d73c1cab050933",
@@ -312,7 +306,7 @@
     },
     {
       "path": "mods/charginggadgets-1.14.1.jar",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.1/charginggadgets-1.14.1.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.2/charginggadgets-1.14.1.jar",
       "size": 67206,
       "sha256": "411bae6c95c1c4ab19e0431785341dabe39b6eaf5f132abd00514264243ba2ac"
     },
@@ -947,12 +941,6 @@
       "size": 48947
     },
     {
-      "path": "mods/ultimatewinter-announcement-1.8.1.jar",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.1/ultimatewinter-announcement-1.8.1.jar",
-      "size": 18303728,
-      "sha256": "83a5a001d045c6bd497464c630ed90f4277ac7ca1805842bf72dbbc7121f9bb8"
-    },
-    {
       "path": "mods/veinminer-neoforge-2.14.0+1.21.1.jar",
       "sha256": "bdf08006c0488fcacff5779b7c7a6c2809752d7f16e60b7fd0ab9561b64a406e",
       "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/KXXinkMl/veinminer-neoforge-2.14.0%2B1.21.1.jar",
@@ -987,12 +975,6 @@
       "sha256": "7f35bc1a71daed4bc059589931a0a61e407b0b4c397b1d98fd20e501e27368a8",
       "url": "https://cdn.modrinth.com/data/l0h5MtkA/versions/4IuP7gWB/windswept-1.21.1-4.0.4.jar",
       "size": 10382969
-    },
-    {
-      "path": "mods/wintershop-1.8.0.jar",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.0/wintershop-1.8.0.jar",
-      "size": 3550799,
-      "sha256": "ebbf4b8371000281bed9662891e22ee4864bb3c5cad2567bf8700f50eb425815"
     },
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -1113,6 +1095,24 @@
       "sha256": "e207c3c7e2ca572457e03b998dbfa383fb1251324ad78ea7b7faee90b533d748",
       "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip",
       "size": 1243081
+    },
+    {
+      "path": "mods/wintershop-1.8.2.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.2/wintershop-1.8.2.jar",
+      "sha256": "cb97630a51fbc723721d1c691c99804331c2b7aa14e4f00d28897e40f9d6976e",
+      "size": 3566643
+    },
+    {
+      "path": "mods/ultimatewinter-announcement-1.8.2.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.2/ultimatewinter-announcement-1.8.2.jar",
+      "sha256": "62e9075c209c5537772d2597238965629be52730257fd5c6f20e7805f26f57ac",
+      "size": 20636753
+    },
+    {
+      "path": "config/ultimatewinter/announcement.json",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.2/announcement.json",
+      "sha256": "fd0f52743fc2a3102947e72cfe54099e010507af4edd4abcbef66afb3169607a",
+      "size": 355
     }
   ],
   "launcher": {
@@ -1213,6 +1213,8 @@
   },
   "removedFiles": [
     "mods/ultimatewinter-announcement-1.7.1-r2.jar",
-    "mods/ultimatewinter-announcement-1.8.0.jar"
+    "mods/ultimatewinter-announcement-1.8.0.jar",
+    "mods/ultimatewinter-announcement-1.8.1.jar",
+    "mods/wintershop-1.8.0.jar"
   ]
 }
