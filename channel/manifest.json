@@ -2,8 +2,32 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.267",
-  "revision": 22,
+  "revision": 23,
   "files": [
+    {
+      "path": "config/buildinggadgets2-common.toml",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/buildinggadgets2-common.toml",
+      "sha256": "602eb7e60dac4c19cc4066012afc78c1ad99e318b3aef567b33d15ef33688cf2",
+      "size": 1384
+    },
+    {
+      "path": "config/createfastschematiccannon-common.toml",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/createfastschematiccannon-common.toml",
+      "sha256": "4452cb160c8958bd5bb156d133b242d9ac6d1b580520ca58ac7be70796cba04e",
+      "size": 3916
+    },
+    {
+      "path": "config/dragonlib-common.toml",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/dragonlib-common.toml",
+      "sha256": "93c497ab55bd01ef504f48f0297cfa5723e5fd078c68713ae28d147aa126a660",
+      "size": 3104
+    },
+    {
+      "path": "config/ultimatewinter/announcement.json",
+      "sha256": "491022c75e6a13f93da9cee19458b2938ab8410eaaff85db02865dbb68e23d7b",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/announcement.json",
+      "size": 375
+    },
     {
       "path": "mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
       "sha256": "a24674330b8de59a02e0ebe4dd81fcff15d90e8c1cdcc32980d73c1cab050933",
@@ -53,16 +77,34 @@
       "size": 18382
     },
     {
+      "path": "mods/ConstructionSticks-1.21.1-1.5.0.jar",
+      "sha256": "b226f8b4c31d65f1aba7af22a6f840abda7ef1d3ba38706fb793606c6d00ee19",
+      "url": "https://cdn.modrinth.com/data/ooyjDLZt/versions/5dwDOCYP/ConstructionSticks-1.21.1-1.5.0.jar",
+      "size": 264739
+    },
+    {
       "path": "mods/Controlling-neoforge-1.21.1-19.0.5.jar",
       "sha256": "cc525fb6b030d9e4d33176983f278919e17b33935e2ca568929bdfa98f2b44a0",
       "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/FaNppCJJ/Controlling-neoforge-1.21.1-19.0.5.jar",
       "size": 77555
     },
     {
+      "path": "mods/CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar",
+      "sha256": "062a395d87f8526bb441d03f47570c72852260e8eff7b7d1c7943d9bf165f267",
+      "url": "https://cdn.modrinth.com/data/DebMSCVn/versions/tzDRdHwO/CreateFastSchematicCannon-2.6.3-neoforge-1.21.1.jar",
+      "size": 80568
+    },
+    {
       "path": "mods/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
       "sha256": "51f7bacd997e7821bf927a96939c901dd3b8f6d5310fda672dc01140a6192da9",
       "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/addF5vig/CreativeCore_NEOFORGE_v2.13.56_mc1.21.1.jar",
       "size": 1240248
+    },
+    {
+      "path": "mods/Design-n-Decor-1.21.1-2.2b.jar",
+      "sha256": "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f",
+      "url": "https://cdn.modrinth.com/data/x49wilh8/versions/uQsIRky8/Design-n-Decor-1.21.1-2.2b.jar",
+      "size": 6329899
     },
     {
       "path": "mods/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar",
@@ -197,6 +239,12 @@
       "size": 768518
     },
     {
+      "path": "mods/StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+      "sha256": "7d768aaaecbd0228c57d3a3c1fcee0c04469a42ea218925f93763ed33afe566c",
+      "url": "https://cdn.modrinth.com/data/guitPqEi/versions/px0CCB06/StorageDrawers-neoforge-1.21.1-13.11.4.jar",
+      "size": 1131420
+    },
+    {
       "path": "mods/Structory_26.2_v1.3.7.jar",
       "sha256": "e9079b2bb9bc2efb9b0f1244376488e41f8b50f25415094d8f03dc753cdfb131",
       "url": "https://cdn.modrinth.com/data/aKCwCJlY/versions/TUbwu7eG/Structory_26.2_v1.3.7.jar",
@@ -249,6 +297,12 @@
       "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6",
       "url": "https://cdn.modrinth.com/data/P0Mu4wcQ/versions/lMfuK0o7/artifacts-neoforge-13.2.5.jar",
       "size": 1086922
+    },
+    {
+      "path": "mods/athena-neoforge-1.21.1-4.0.6.jar",
+      "sha256": "43699885bbce3343916d4c5c4940cf0e3f9f6f02fdeb46e8655e121b42282ec5",
+      "url": "https://cdn.modrinth.com/data/b1ZV3DIJ/versions/dJgL278E/athena-neoforge-1.21.1-4.0.6.jar",
+      "size": 99944
     },
     {
       "path": "mods/backported_animal_variants-0.2-1.21.1.jar",
@@ -317,6 +371,12 @@
       "size": 91948
     },
     {
+      "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
+      "sha256": "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291",
+      "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar",
+      "size": 15020578
+    },
+    {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",
       "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4",
       "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
@@ -377,16 +437,40 @@
       "size": 2127265
     },
     {
+      "path": "mods/create_connected-1.3.4-mc1.21.1.jar",
+      "sha256": "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe",
+      "url": "https://cdn.modrinth.com/data/Vg5TIO6d/versions/nu0SRAzo/create_connected-1.3.4-mc1.21.1.jar",
+      "size": 6806594
+    },
+    {
       "path": "mods/create_train_workshop-1.0.0.jar",
       "sha256": "773fcc0b7adfc401932784634c6f35adcc65017505510e742ebd9cb3f272a8f0",
       "url": "https://edge.forgecdn.net/files/9358/269/create_train_workshop-1.0.0.jar",
       "size": 506735
     },
     {
+      "path": "mods/createaddition-1.7.2.jar",
+      "sha256": "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414",
+      "url": "https://cdn.modrinth.com/data/kU1G12Nn/versions/hsjVajlP/createaddition-1.7.2.jar",
+      "size": 1772844
+    },
+    {
+      "path": "mods/createdeco-2.1.3.jar",
+      "sha256": "edacf1ad0bd6b9f1667d711650dc0cde604356d91caca7ca1ec428c2f9400c6e",
+      "url": "https://cdn.modrinth.com/data/sMvUb4Rb/versions/qrcMVoBD/createdeco-2.1.3.jar",
+      "size": 3328498
+    },
+    {
       "path": "mods/createfood-neoforge-1.21.1-3.1.0.jar",
       "sha256": "e8a1355c2325462bfa67b088ee6d20df945d1b1dbe1ed1accf69056c548e68b5",
       "url": "https://cdn.modrinth.com/data/4HnO3el1/versions/ceXg6dlq/createfood-neoforge-1.21.1-3.1.0.jar",
       "size": 12362963
+    },
+    {
+      "path": "mods/createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar",
+      "sha256": "2f8e2041970bd7cc170cecad1f430e9a80b3d7834972a26d6bf046d5986c9d01",
+      "url": "https://cdn.modrinth.com/data/Dq3STxps/versions/yutkbx5l/createrailwaysnavigator-0.10.1-beta%2Bmc1.21.1-neoforge.jar",
+      "size": 4677603
     },
     {
       "path": "mods/crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
@@ -417,6 +501,12 @@
       "sha256": "76c38f6034c79a904e607f0e3679776de38b5f5112bcc0c97953138aa0b24182",
       "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v0.0.16/dillon-snowplacement-1.0.0.jar",
       "size": 1750
+    },
+    {
+      "path": "mods/dragonlib-3.0.29+mc1.21.1-neoforge.jar",
+      "sha256": "33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493",
+      "url": "https://cdn.modrinth.com/data/sbIsGaOV/versions/y30Bx41r/dragonlib-3.0.29%2Bmc1.21.1-neoforge.jar",
+      "size": 2117194
     },
     {
       "path": "mods/drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.jar",
@@ -503,10 +593,22 @@
       "sha256": "98b00c73cd349a1143e106cd8bd1706f1b01dc579669e8c82ab5ec01f1b258e0"
     },
     {
+      "path": "mods/framework-neoforge-1.21.1-0.13.11-signed.jar",
+      "sha256": "429ea90a162d7c25c1463ee60979e4d7b1ddb525d9384a3a2a2f45d70bda03f5",
+      "url": "https://github.com/MrCrayfish/Framework/releases/download/v1.21.1-0.13.11/framework-neoforge-1.21.1-0.13.11-signed.jar",
+      "size": 387334
+    },
+    {
       "path": "mods/friendsandfoes-neoforge-5.0.5+mc1.21.1.jar",
       "sha256": "383db41ae49cab07676cf180ba10d2135427bd04cdad01704dda2cafe02157aa",
       "url": "https://cdn.modrinth.com/data/BOCJKD49/versions/SHNibBGE/friendsandfoes-neoforge-5.0.5%2Bmc1.21.1.jar",
       "size": 5280774
+    },
+    {
+      "path": "mods/fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "sha256": "8038ec768a3695873d0fc1c1cf9ca008dbc5d9581a8d77b3a1cd708c767dc89a",
+      "url": "https://cdn.modrinth.com/data/p19vrgc2/versions/bMsje0Q7/fusion-1.3.17-neoforge-mc1.21.1.jar",
+      "size": 949827
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
@@ -549,6 +651,12 @@
       "sha256": "a94affe059d2cb090be783776028e6c793ccf72b180aec90b871ebf559d7ba07",
       "url": "https://cdn.modrinth.com/data/GWInWdVh/versions/DgNqR6qL/instant-borderless-1.0.2-neoforge.jar",
       "size": 1671835
+    },
+    {
+      "path": "mods/interiors-1.21.1-neoforge-0.6.1.jar",
+      "sha256": "0d1326fb8b67623ae1c69a63b788dcdcecaf8df400c7d8e5e55ace79a5166fe5",
+      "url": "https://cdn.modrinth.com/data/r4Knci2k/versions/gBrfZy6S/interiors-1.21.1-neoforge-0.6.1.jar",
+      "size": 486912
     },
     {
       "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
@@ -797,10 +905,28 @@
       "size": 46256
     },
     {
+      "path": "mods/rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "sha256": "cd638bb122d7e1afce4f38b1c7da3af99be7b9f523869cfbc15e5347db5f8d9a",
+      "url": "https://cdn.modrinth.com/data/B0g2vT6l/versions/6muGRqvu/rechiseled-1.2.6-neoforge-mc1.21.jar",
+      "size": 11526036
+    },
+    {
+      "path": "mods/rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
+      "sha256": "ba89cd5d1221621ed226cc7f1c26dc84a660cc4f6d122753052429f96d71248d",
+      "url": "https://cdn.modrinth.com/data/E6867niZ/versions/VnOezhJR/rechiseledcreate-1.1.1-neoforge-mc1.21.jar",
+      "size": 983177
+    },
+    {
       "path": "mods/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
       "sha256": "9e636024b592b580b53b32d38aedcd1ff5e0a429b0b1b79629ef628e0199e881",
       "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6%2Bmc1.21.1.jar",
       "size": 266738
+    },
+    {
+      "path": "mods/refurbished_furniture-neoforge-1.21.1-1.0.22-signed.jar",
+      "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf",
+      "url": "https://github.com/MrCrayfish/MrCrayfishFurnitureMod-Refurbished/releases/download/v1.21.1-1.0.22/refurbished_furniture-neoforge-1.21.1-1.0.22-signed.jar",
+      "size": 7133477
     },
     {
       "path": "mods/relics_artifacts-neoforge-1.0.6+mc1.21.1.jar",
@@ -905,6 +1031,18 @@
       "size": 837755
     },
     {
+      "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "sha256": "d2ba7b839a2268e4e223457e813d11aa2476c3bf708a7bba691d8fc851778a4b",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+      "size": 207514
+    },
+    {
+      "path": "mods/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+      "sha256": "3d3edbae6ccef1272a09bfe3d05c10afc4841ab74ab3455cc3a2ef60c8608c54",
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/Bmsxj5pY/supermartijn642corelib-1.1.26b-neoforge-mc1.21.jar",
+      "size": 593501
+    },
+    {
       "path": "mods/supplementaries-1.21.1-4.1.4-neoforge.jar",
       "sha256": "04bf0c80070fdcafd4dfc2f8a259d32ec7abc7c31b7667e00d01d67e77d5c7f0",
       "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar",
@@ -941,6 +1079,12 @@
       "size": 48947
     },
     {
+      "path": "mods/ultimatewinter-announcement-1.9.0.jar",
+      "sha256": "93216d108d768efb3c747d17f1d0cad4a399833f9d1079f2aecc6bad72075ee5",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/ultimatewinter-announcement-1.9.0.jar",
+      "size": 24146682
+    },
+    {
       "path": "mods/veinminer-neoforge-2.14.0+1.21.1.jar",
       "sha256": "bdf08006c0488fcacff5779b7c7a6c2809752d7f16e60b7fd0ab9561b64a406e",
       "url": "https://cdn.modrinth.com/data/OhduvhIc/versions/KXXinkMl/veinminer-neoforge-2.14.0%2B1.21.1.jar",
@@ -975,6 +1119,12 @@
       "sha256": "7f35bc1a71daed4bc059589931a0a61e407b0b4c397b1d98fd20e501e27368a8",
       "url": "https://cdn.modrinth.com/data/l0h5MtkA/versions/4IuP7gWB/windswept-1.21.1-4.0.4.jar",
       "size": 10382969
+    },
+    {
+      "path": "mods/wintershop-1.9.0.jar",
+      "sha256": "e3c15f4a9c9cf3de1e001d340d36094eedbca0c9f9e8ec0f5fe33b2f752cd773",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/wintershop-1.9.0.jar",
+      "size": 3623591
     },
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -1095,24 +1245,6 @@
       "sha256": "e207c3c7e2ca572457e03b998dbfa383fb1251324ad78ea7b7faee90b533d748",
       "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/IsqhVpb8/Solas%20Shader%20V3.9.zip",
       "size": 1243081
-    },
-    {
-      "path": "mods/wintershop-1.8.2.jar",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.2/wintershop-1.8.2.jar",
-      "sha256": "cb97630a51fbc723721d1c691c99804331c2b7aa14e4f00d28897e40f9d6976e",
-      "size": 3566643
-    },
-    {
-      "path": "mods/ultimatewinter-announcement-1.8.2.jar",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.2/ultimatewinter-announcement-1.8.2.jar",
-      "sha256": "62e9075c209c5537772d2597238965629be52730257fd5c6f20e7805f26f57ac",
-      "size": 20636753
-    },
-    {
-      "path": "config/ultimatewinter/announcement.json",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.8.2/announcement.json",
-      "sha256": "fd0f52743fc2a3102947e72cfe54099e010507af4edd4abcbef66afb3169607a",
-      "size": 355
     }
   ],
   "launcher": {
@@ -1212,9 +1344,12 @@
     ]
   },
   "removedFiles": [
+    "mods/dye-depot-1.21.1-neoforge-2.1.3.jar",
     "mods/ultimatewinter-announcement-1.7.1-r2.jar",
     "mods/ultimatewinter-announcement-1.8.0.jar",
     "mods/ultimatewinter-announcement-1.8.1.jar",
-    "mods/wintershop-1.8.0.jar"
+    "mods/ultimatewinter-announcement-1.8.2.jar",
+    "mods/wintershop-1.8.0.jar",
+    "mods/wintershop-1.8.2.jar"
   ]
 }
