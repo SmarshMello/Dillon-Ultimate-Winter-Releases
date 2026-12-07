@@ -2,7 +2,7 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.267",
-  "revision": 24,
+  "revision": 25,
   "files": [
     {
       "path": "config/buildinggadgets2-common.toml",
@@ -24,9 +24,9 @@
     },
     {
       "path": "config/ultimatewinter/announcement.json",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.10.0/announcement.json",
-      "sha256": "f2663b2bb44471eeba084491932f51b94c65409daf2f6b59a1bc212d2e40af38",
-      "size": 330
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.10.1/announcement.json",
+      "sha256": "1ef313276467ba9420138668b763bb822cb358e37628ee502dc697cc7ff40389",
+      "size": 345
     },
     {
       "path": "mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
@@ -1307,9 +1307,9 @@
       "size": 48947
     },
     {
-      "path": "mods/ultimatewinter-announcement-1.10.0.jar",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.10.0/ultimatewinter-announcement-1.10.0.jar",
-      "sha256": "fc12cef779e44bfb79e4d5c07b98672d80792bdad381a7df0a56ce63ac35e942",
+      "path": "mods/ultimatewinter-announcement-1.10.1.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.10.1/ultimatewinter-announcement-1.10.1.jar",
+      "sha256": "e3613bc252d07761b31baf829738b1e60f41f2af9af5432dbcf8bf221ebafb14",
       "size": 33776897
     },
     {
@@ -1547,7 +1547,7 @@
       "size": 4182799
     },
     {
-      "path": "resourcepacks/§d§lGlowy Nether Portals.zip",
+      "path": "resourcepacks/\u00a7d\u00a7lGlowy Nether Portals.zip",
       "url": "https://cdn.modrinth.com/data/k7um3II4/versions/bbL23zQU/%C2%A7d%C2%A7lGlowy%20Nether%20Portals.zip",
       "sha256": "23ea3891fd6259fd64c22faafd0d49e3b24641f02b9013002a6fe94ab671f37e",
       "size": 274561
@@ -1584,9 +1584,9 @@
     }
   ],
   "launcher": {
-    "revision": 18,
-    "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v0.0.18/DillonWinterClient-18.exe",
-    "sha256": "d22fe5f7a4df623d9e643f7d6cc3c02de54296616f207ae0fb3a410babcf0dbf"
+    "revision": 19,
+    "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v0.0.19/DillonWinterClient-19.exe",
+    "sha256": "0c4f120d01bf159d5f4c2480bbcf0f0d8fb0453c529d51bce610ec022650e8ef"
   },
   "server": "schmidt-nan.tun.ply.gg:4413",
   "resourcePackOrder": [
@@ -1605,7 +1605,7 @@
     "file/Brush & Juice.zip",
     "file/Fancy Crops v1.3.zip",
     "file/Refined Buckets 3.0.zip",
-    "file/§d§lGlowy Nether Portals.zip",
+    "file/\u00a7d\u00a7lGlowy Nether Portals.zip",
     "file/FA+Emissive labPBR.zip",
     "file/Prettier-Horses-1.4.1(Fresh-Animations).zip",
     "file/golems-refreshed-fa-v2.1.zip",
