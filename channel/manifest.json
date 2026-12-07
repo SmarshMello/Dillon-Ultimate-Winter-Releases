@@ -2,7 +2,7 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.267",
-  "revision": 23,
+  "revision": 24,
   "files": [
     {
       "path": "config/buildinggadgets2-common.toml",
@@ -24,9 +24,9 @@
     },
     {
       "path": "config/ultimatewinter/announcement.json",
-      "sha256": "491022c75e6a13f93da9cee19458b2938ab8410eaaff85db02865dbb68e23d7b",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/announcement.json",
-      "size": 375
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.10.0/announcement.json",
+      "sha256": "f2663b2bb44471eeba084491932f51b94c65409daf2f6b59a1bc212d2e40af38",
+      "size": 330
     },
     {
       "path": "mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.jar",
@@ -47,10 +47,22 @@
       "size": 84815086
     },
     {
+      "path": "mods/AnimatedHearts-2.4.0-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/r6I4V7U1/versions/gJ87dcUQ/AnimatedHearts-2.4.0-NeoForge.jar",
+      "sha256": "5fa98f69df996cd0263c02afb6a25606601648c193f7640983add672eed6f659",
+      "size": 484143
+    },
+    {
       "path": "mods/Aquaculture-1.21.1-2.7.22.jar",
       "sha256": "d77cc93b1285e16c2e8dae27565e96c86fbcaec811904b9cdc23a9fc379585ad",
       "url": "https://cdn.modrinth.com/data/Vl1uNAuy/versions/EVDXfAI9/Aquaculture-1.21.1-2.7.22.jar",
       "size": 608905
+    },
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/vMfAKInY/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+      "size": 122050
     },
     {
       "path": "mods/BetterF3-11.0.3-NeoForge-1.21.1.jar",
@@ -71,6 +83,12 @@
       "size": 1977667
     },
     {
+      "path": "mods/Cinematic Interaction-NeoForge-1.21.1-0.18.30.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9345/403/Cinematic%20Interaction-NeoForge-1.21.1-0.18.30.jar",
+      "sha256": "4a6bb18685bb8adbd2ee08a242b08088dbd5d9ddf0bf1c3d140269107ba4d7c5",
+      "size": 1302874
+    },
+    {
       "path": "mods/Clumps-neoforge-1.21.1-19.0.0.1.jar",
       "sha256": "b524ccdace2ef8fd19f5b2074f7de1103ac5065c52553f064c00e098346c293e",
       "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/jo7lDoK4/Clumps-neoforge-1.21.1-19.0.0.1.jar",
@@ -81,6 +99,12 @@
       "sha256": "b226f8b4c31d65f1aba7af22a6f840abda7ef1d3ba38706fb793606c6d00ee19",
       "url": "https://cdn.modrinth.com/data/ooyjDLZt/versions/5dwDOCYP/ConstructionSticks-1.21.1-1.5.0.jar",
       "size": 264739
+    },
+    {
+      "path": "mods/ContinuityNeoForge-3.0.13+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AOAMhINn/versions/P8RhPA0Y/ContinuityNeoForge-3.0.13%2B1.21.1.jar",
+      "sha256": "7f2365556682a869f47ef78f85ea76a72edff9c49dc3267e18d93400a03079b4",
+      "size": 1026559
     },
     {
       "path": "mods/Controlling-neoforge-1.21.1-19.0.5.jar",
@@ -185,6 +209,12 @@
       "size": 1295466
     },
     {
+      "path": "mods/ItemPhysicLite_NEOFORGE_v1.6.13_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/OuyCgP8t/versions/KyZkwHoQ/ItemPhysicLite_NEOFORGE_v1.6.13_mc1.21.1.jar",
+      "sha256": "6c062b12319daf72d156623b36b6acf4a9e0c999884b9301c7e2ffabd8d6b847",
+      "size": 20187
+    },
+    {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810",
       "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
@@ -203,6 +233,12 @@
       "size": 8244141
     },
     {
+      "path": "mods/LeadPhysics-NeoForge-1.21.1-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/NLHMBSBK/versions/8IYU9JM7/LeadPhysics-NeoForge-1.21.1-1.0.0.jar",
+      "sha256": "c3f4323c4f270113c60c51b1af19b393299cd5a0e6bd8bf413d15c352e116fa7",
+      "size": 1104989
+    },
+    {
       "path": "mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
       "sha256": "68e6f4201c5de97b77929a7215c9552495696ca6a3bf3ae4eacc34e135f6cc8b",
       "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/9I21YYxf/MouseTweaks-neoforge-mc1.21-2.26.1.jar",
@@ -215,10 +251,22 @@
       "size": 224657
     },
     {
+      "path": "mods/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar",
+      "url": "https://cdn.modrinth.com/data/XD7XOrAF/versions/PYRrjTaY/OverflowingBars-v21.1.1-1.21.1-NeoForge.jar",
+      "sha256": "5f856c47156915fd13ff42917401e488212bb5e2df25fde41f6ec1b032e383db",
+      "size": 78482
+    },
+    {
       "path": "mods/Philips-Ruins1.21.1-2.0-NeoForge.jar",
       "sha256": "8a0aaee82b287c22abf4a7ea79e88fdbbe717418a0fbd8e44d4bd86146db9a1a",
       "url": "https://cdn.modrinth.com/data/KdJhOYVV/versions/EQHGxQAv/Philips-Ruins1.21.1-2.0-NeoForge.jar",
       "size": 1365582
+    },
+    {
+      "path": "mods/Presence Footsteps [NEOFORGE]+1.21-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/dLfueQtY/versions/APwizIWh/Presence%20Footsteps%20%5BNEOFORGE%5D%2B1.21-1.1.0.jar",
+      "sha256": "59910ff5bd1728d186520d36514e8e18d56c14618702ed55ecf84484dbdc61f0",
+      "size": 5546481
     },
     {
       "path": "mods/Searchables-neoforge-1.21.1-1.0.2.jar",
@@ -251,6 +299,12 @@
       "size": 1261346
     },
     {
+      "path": "mods/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/1Cj3QYAu/SubtleEffects-neoforge-1.21.1-1.15.3.jar",
+      "sha256": "514959b570a7bf60a48a7fff6ca5dfe45c682a9bbe2b5ff4f4e5ca4154a4f0d5",
+      "size": 3477966
+    },
+    {
       "path": "mods/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
       "sha256": "f9bea7865d57c0f32075fc1e8b760d048cf77513c8d93fa41c181ad190eb4449",
       "url": "https://cdn.modrinth.com/data/kfqD1JRw/versions/3646RfLS/VisualWorkbench-v21.1.2-1.21.1-NeoForge.jar",
@@ -269,6 +323,12 @@
       "size": 7239618
     },
     {
+      "path": "mods/aitk-1.2.2-neoforge+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/A0W9tMly/versions/oXfqKW4S/aitk-1.2.2-neoforge%2B1.21.1.jar",
+      "sha256": "9dbf5cf979cc895512886e7f07096357cd1b6fb89138d957a16dafb646cfdc15",
+      "size": 33002
+    },
+    {
       "path": "mods/amendments-1.21-2.3.0-neoforge.jar",
       "sha256": "e66e6a8b27a7836ba0160b8f8cb588d309cea1feb281adc0e9913e7714847661",
       "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/OQcxlvnY/amendments-1.21-2.3.0-neoforge.jar",
@@ -285,6 +345,12 @@
       "sha256": "38b48dd6231341c9f964ce6e42c57ec866c6cc8f72bec938390a59bafb3922df",
       "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uAKA6Laj/appleskin-neoforge-mc1.21-3.0.9.jar",
       "size": 75804
+    },
+    {
+      "path": "mods/aquariuslibs-1.2.0-neoforge-1.21.1-21.1.217.jar",
+      "url": "https://cdn.modrinth.com/data/KkHnyaL6/versions/sPrpmle3/aquariuslibs-1.2.0-neoforge-1.21.1-21.1.217.jar",
+      "sha256": "6ad4d547330d02dade5946c6b7172d00f7d6cc7357751dd41440046f85abef28",
+      "size": 234187
     },
     {
       "path": "mods/architectury-13.0.12-neoforge.jar",
@@ -329,6 +395,12 @@
       "size": 193619
     },
     {
+      "path": "mods/bettermounthudport-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/eJavP8Jd/versions/C9Pkk9o0/bettermounthudport-1.0.0.jar",
+      "sha256": "9c3fc80eeb02246ce31e103a539ec7b2f1960f0b58030f9e3c6c92aad14d3bc2",
+      "size": 14035
+    },
+    {
       "path": "mods/blueprint-1.21.1-8.2.0.jar",
       "sha256": "698b2e901e371202a583c1057fa50bb7b2415a359263b37dc8e62d3b73ea8a74",
       "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/FHOjk8Ez/blueprint-1.21.1-8.2.0.jar",
@@ -371,6 +443,12 @@
       "size": 91948
     },
     {
+      "path": "mods/chatanimation-neoforge-1.3.5+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/ObpFSVJe/chatanimation-neoforge-1.3.5%2Bmc1.21.jar",
+      "sha256": "94cdd57cdd4d64d60b51e31eb80d9f56e1fe841e21bb75e7f67d76fb5694694a",
+      "size": 1068711
+    },
+    {
       "path": "mods/chipped-neoforge-1.21.1-4.0.2.jar",
       "sha256": "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291",
       "url": "https://cdn.modrinth.com/data/BAscRYKm/versions/eqVowbGc/chipped-neoforge-1.21.1-4.0.2.jar",
@@ -405,6 +483,12 @@
       "sha256": "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759",
       "url": "https://cdn.modrinth.com/data/UT2M39wf/versions/zLlVJXf0/copycats-3.0.11%2Bmc.1.21.1-neoforge.jar",
       "size": 1805121
+    },
+    {
+      "path": "mods/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "url": "https://cdn.modrinth.com/data/rLLJ1OZM/versions/H2YXCYUY/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "sha256": "9b32bcf2c793d33b93b5d4739c0dc4b64231025c7dc5fe40732b66d7cf4b2826",
+      "size": 63981
     },
     {
       "path": "mods/cozy_cabins_and_cottages-1.0.0-neoforge-1.21.1.jar",
@@ -497,6 +581,12 @@
       "size": 12491
     },
     {
+      "path": "mods/custom-glow-enchantment-outline-neoforge-1.21.1-1.2.4.jar",
+      "url": "https://cdn.modrinth.com/data/Q2rI8IqW/versions/d0xjkIro/custom-glow-enchantment-outline-neoforge-1.21.1-1.2.4.jar",
+      "sha256": "7e1eced4f91d1e642ff4cc2d16296237d94f0d5a95ddbcbd04cbddd3c1b4bbf9",
+      "size": 666852
+    },
+    {
       "path": "mods/dillon-snowplacement-1.0.0.jar",
       "sha256": "76c38f6034c79a904e607f0e3679776de38b5f5112bcc0c97953138aa0b24182",
       "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v0.0.16/dillon-snowplacement-1.0.0.jar",
@@ -527,6 +617,24 @@
       "size": 220193
     },
     {
+      "path": "mods/dynamiccrosshair-9.11+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/ZcR9weSm/versions/RShcBQz5/dynamiccrosshair-9.11%2B1.21.1-neoforge.jar",
+      "sha256": "2259d04512cccce9796e6975483e3ddf48f69678dbf42b7e9cff38da3095f4f0",
+      "size": 514029
+    },
+    {
+      "path": "mods/effectual-neoforge-1.4.2-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/OoF97Pto/versions/BM24IMvt/effectual-neoforge-1.4.2-1.21.1.jar",
+      "sha256": "dd4cc184817c300fb514f64067be05ecd98f71e44314cea454d7dcd6d4398d8f",
+      "size": 331597
+    },
+    {
+      "path": "mods/emf_compat_carry_on_neoforge_1.21.1_2.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/BPD5ZhBo/versions/rWi4iYwg/emf_compat_carry_on_neoforge_1.21.1_2.2.0.jar",
+      "sha256": "32485ba62be6607ee49199550973590f3ec866cabddf5a08a039331563ca1ec5",
+      "size": 229644
+    },
+    {
       "path": "mods/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
       "sha256": "2a05e77ca5cc9eaae93aca56983edc4b5eec6db6dfb0f6bf3cd04f4b83dc0572",
       "size": 188553,
@@ -537,6 +645,18 @@
       "sha256": "7f41fa82a3285dd5699baeebae5505cee96e60fcab1641b4e6b92e8d8ef6deaa",
       "size": 125976,
       "url": "https://cdn.modrinth.com/data/XLUpeCri/versions/ljyNApFM/emf_compat_immersive_melodies_neoforge_1.21.1_1.2.1.jar"
+    },
+    {
+      "path": "mods/emf_compat_not_enough_animations_neoforge_1.21.1_1.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/IGCrWfL7/versions/5woW9GNz/emf_compat_not_enough_animations_neoforge_1.21.1_1.2.2.jar",
+      "sha256": "235dd4e3793406f41c3d0eaf157e412824403dfbfe81814aa272fb085330e1af",
+      "size": 111726
+    },
+    {
+      "path": "mods/emf_compat_watut_neoforge_1.21.1_1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/PIxeWxJ0/versions/6nj11UwF/emf_compat_watut_neoforge_1.21.1_1.1.0.jar",
+      "sha256": "5002e5009fd66b844a219840a1c4654cad90ee69d056a9051d61a78b4ca76c16",
+      "size": 172336
     },
     {
       "path": "mods/enchanted_fishing_line-1.1.1-neoforge-1.21.1.jar",
@@ -611,6 +731,18 @@
       "size": 949827
     },
     {
+      "path": "mods/fwa+1.21.1-neoforge-1.3.10.jar",
+      "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/hLXAMrG5/fwa%2B1.21.1-neoforge-1.3.10.jar",
+      "sha256": "4a61037c9acdbce7106c7f42c76ff15764bdc782a8b5db11d8995308dd8ea09f",
+      "size": 410968
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/jRuOkBAG/fzzy_config-0.7.7%2Bfix1%2B1.21%2Bneoforge.jar",
+      "sha256": "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5",
+      "size": 2392720
+    },
+    {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.6.jar",
       "sha256": "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee",
       "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar",
@@ -633,6 +765,12 @@
       "sha256": "6f2a776fb28ed07d370899814e5e711fbeebe31396097d78a3b550439b364948",
       "url": "https://cdn.modrinth.com/data/pJmCFF0p/versions/JfqnpP2Z/handcrafted-neoforge-1.21.1-4.0.3.jar",
       "size": 7132842
+    },
+    {
+      "path": "mods/horseman-neoforge-1.21.1-1.5.14.jar",
+      "url": "https://cdn.modrinth.com/data/qIv5FhAA/versions/egIKRE5K/horseman-neoforge-1.21.1-1.5.14.jar",
+      "sha256": "9244e51f634e8b1ae7013eb6a4940ad5c6ae63202012ebb7a5340e9ca8e34dd3",
+      "size": 453942
     },
     {
       "path": "mods/immersive_aircraft-neoforge-1.7.0+1.21.1.jar",
@@ -675,6 +813,12 @@
       "sha256": "8bc3936d869e4040a5649c58b7e8be1c78c82a245c0dc07bdd68ab49121a222c",
       "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/ufHUqt9b/jei-1.21.1-neoforge-19.51.0.418.jar",
       "size": 1804792
+    },
+    {
+      "path": "mods/justsit-1.0.0-neoforge-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/i3b0Zjk0/versions/z57djj6F/justsit-1.0.0-neoforge-1.21.1.jar",
+      "sha256": "169ce1992b7f005a82d948084f9afbc4d0f6f103b202fba53e2cc9f54a899781",
+      "size": 22386
     },
     {
       "path": "mods/justzoom_neoforge_3.1.0_MC_1.21.1.jar",
@@ -735,6 +879,12 @@
       "sha256": "98f061ba69d31764fa10ab7810ca49062633e107a6b261ba3b66dc25ba5fef7b",
       "url": "https://cdn.modrinth.com/data/onSQdWhM/versions/BGe4KMlE/libIPN-neoforge-1.21.1-6.6.3.jar",
       "size": 626146
+    },
+    {
+      "path": "mods/libjf-3.17.7+forge.jar",
+      "url": "https://cdn.modrinth.com/data/WKwQAwke/versions/kCSwQJ9C/libjf-3.17.7%2Bforge.jar",
+      "sha256": "1617ee79d44d04596d79522e339a6001f9f0478229594473d23900f1f8411da4",
+      "size": 681557
     },
     {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
@@ -827,6 +977,12 @@
       "size": 36096
     },
     {
+      "path": "mods/modefite-neoforge-1.0.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/qjlkcVfy/versions/cy8BkRZc/modefite-neoforge-1.0.1%2B1.21.1.jar",
+      "sha256": "959272d5a7acc809881da7bcadda84ec8b1bf75ffcd8f84e989758a262bc6696",
+      "size": 131591
+    },
+    {
       "path": "mods/modernfix-neoforge-5.27.27+mc1.21.1.jar",
       "sha256": "7010aae2e837122fe8dabd5932358e2ba334fcbc62ca6530cb1cb00402d2c63b",
       "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ZDZENbHH/modernfix-neoforge-5.27.27%2Bmc1.21.1.jar",
@@ -843,6 +999,12 @@
       "sha256": "fbde3e7f2d0489c465c6b9f1642e53b9ef9b07126b505ab0193fa8679f0466e1",
       "url": "https://cdn.modrinth.com/data/51shyZVL/versions/ucyxnpWe/moreculling-neoforge-1.21.1-1.0.11.jar",
       "size": 337255
+    },
+    {
+      "path": "mods/mru-1.0.41+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/SNVQ2c0g/versions/Kpai1paZ/mru-1.0.41%2B1.21.1-neoforge.jar",
+      "sha256": "245ebec0b410fb1a7456bb0cd970ea015fb7c243a0f45a4d79d655dc01bb6d89",
+      "size": 151764
     },
     {
       "path": "mods/naturalist-2.0.7-neoforge-1.21.1.jar",
@@ -863,6 +1025,12 @@
       "size": 117108
     },
     {
+      "path": "mods/particlerain-4.0.4+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/DW2m22Qi/particlerain-4.0.4%2B1.21.1-neoforge.jar",
+      "sha256": "a14df1ac5a47ebad501b3f2b8e8d008317de220b6b209d56ac8f445970851421",
+      "size": 626707
+    },
+    {
       "path": "mods/particular-1.21.1-NeoForge-1.6.1.jar",
       "sha256": "5d1f110310f05a46ba206e251dbf12fecffad42b44712cb6ddef5465a88e4669",
       "url": "https://cdn.modrinth.com/data/pYFUU6cq/versions/me3CPlcs/particular-1.21.1-NeoForge-1.6.1.jar",
@@ -873,6 +1041,12 @@
       "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b",
       "url": "https://cdn.modrinth.com/data/tagwiZkJ/versions/VEburL70/polymorph-neoforge-1.1.0%2B1.21.1.jar",
       "size": 174972
+    },
+    {
+      "path": "mods/polytone-1.21-5.3.8-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/3qAYkBMB/versions/Ty5Aowoi/polytone-1.21-5.3.8-neoforge.jar",
+      "sha256": "7c78b6f425d84a85dc1dcdc6d2d00073fbe16f9de0217325467d9d218a5cd96d",
+      "size": 1806379
     },
     {
       "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
@@ -941,10 +1115,22 @@
       "size": 484332
     },
     {
+      "path": "mods/respackopts-4.14.0+1.21.1.forge.4.jar",
+      "url": "https://cdn.modrinth.com/data/TiF5QWZY/versions/zVaOQTh5/respackopts-4.14.0%2B1.21.1.forge.4.jar",
+      "sha256": "e5c505097ddac82abf351808473f8fb4c8eb24f3a7cf1e6333644f708b4dbc65",
+      "size": 573434
+    },
+    {
       "path": "mods/riverfishing-neoforge-1.0.0+1.21.1.jar",
       "sha256": "4cdfe6ecb74931e749959498e10c5f9fece383dce98129e1ae9333073cd1a64f",
       "url": "https://cdn.modrinth.com/data/5acJO3EU/versions/Yx2ULbgf/riverfishing-neoforge-1.0.0%2B1.21.1.jar",
       "size": 13695972
+    },
+    {
+      "path": "mods/rsls-neoforge-1.1.18.jar",
+      "url": "https://cdn.modrinth.com/data/SKW62Pht/versions/GuMYbmfF/rsls-neoforge-1.1.18.jar",
+      "sha256": "b39a33b2d0ddb5a11fce2af054a56a54f7431fc94d62f532d07e067d8031c956",
+      "size": 61039
     },
     {
       "path": "mods/rusticdelight-neoforge-1.21-1.7.1.jar",
@@ -977,6 +1163,12 @@
       "size": 1905514
     },
     {
+      "path": "mods/smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/ydZic5r4/versions/tnvwgXE6/smoothswapping-0.9.3.2-1.21.1-neoforge.jar",
+      "sha256": "c1187b545097df22c528e9339902ab3631bea2da2b94f7b1569faabbc548d041",
+      "size": 62900
+    },
+    {
       "path": "mods/snowundertrees-1.21.1-1.7.jar",
       "sha256": "744eb08f8438272f1792f2793795165b9d0ac1002e68d02610b0b521a7f65eb6",
       "url": "https://cdn.modrinth.com/data/Q3vyMuj2/versions/OYaUDns6/snowundertrees-1.21.1-1.7.jar",
@@ -1007,6 +1199,12 @@
       "size": 1292934
     },
     {
+      "path": "mods/softimprints-neoforge-1.21.1-2.8.0.jar",
+      "url": "https://cdn.modrinth.com/data/UhxJgB1o/versions/cOfawGEr/softimprints-neoforge-1.21.1-2.8.0.jar",
+      "sha256": "948fe2d229b0eaf0ac66112c4a00d9dec0c91f3bdeee8fd6348021de6e34c806",
+      "size": 609547
+    },
+    {
       "path": "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
       "sha256": "8df6a8ebad2aebc71bc54e51eddd47fe931ed8bc338f7d1924e272ac72e38092",
       "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/8YikAvYD/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar",
@@ -1023,6 +1221,18 @@
       "sha256": "21e9487fbba2d34b74f2485b01b0e49bc40029cbddaa0868973af5058db503cc",
       "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/nBVPkZX4/sophisticatedstorage-1.21.1-1.5.77.1982.jar",
       "size": 1823927
+    },
+    {
+      "path": "mods/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/85fA7L1W/sound-physics-remastered-neoforge-1.21.1-1.5.2.jar",
+      "sha256": "108cac1fe49d0dc210183d69787db5a359cdc03c5b580eb8ab0208be7f072982",
+      "size": 204230
+    },
+    {
+      "path": "mods/sounds-2.4.22+lts+1.21.1-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/ZouiUX7t/versions/kti7i9SG/sounds-2.4.22%2Blts%2B1.21.1-neoforge.jar",
+      "sha256": "d3bda0a7a5b1f267747da182e788139da380f625eaf96a5c2a8fa5bcb8d908b7",
+      "size": 8732437
     },
     {
       "path": "mods/storagedelight-26.09.17-1.21-neoforge.jar",
@@ -1055,10 +1265,28 @@
       "size": 752062
     },
     {
+      "path": "mods/swinginglanterns-neoforge-1.21.1-2.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/3IOcW74j/versions/WtcN35WK/swinginglanterns-neoforge-1.21.1-2.1.2.jar",
+      "sha256": "a4ef0c7dc83288e8189c2daba4bf09f2efb2916a64daf1de66ad990023694913",
+      "size": 2121324
+    },
+    {
+      "path": "mods/tlib-neoforge-1.5.0-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/sBn7rVvc/versions/hRjgkoz4/tlib-neoforge-1.5.0-1.21.1.jar",
+      "sha256": "e8362f364c262ce1405c568c968fc3a0a69042d5223deecfbbb0595a0514f035",
+      "size": 228515
+    },
+    {
       "path": "mods/toucanlib-neoforge-1.21.1-1.0.0.jar",
       "sha256": "2fb75d4cbfd7d5a8c3fc5fa4518b3bb3713bdd0399b8e13152d1fb47478a145f",
       "url": "https://cdn.modrinth.com/data/dXwOQg6L/versions/E3VNeyP9/toucanlib-neoforge-1.21.1-1.0.0.jar",
       "size": 353643
+    },
+    {
+      "path": "mods/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+      "url": "https://github.com/victorkozhokin/emf-compat/releases/download/v2.4.0/touch_n_motion_neoforge_1.21.1_1.0.5.jar",
+      "sha256": "c17d3b7827e4c1f581d890c42dcef73901a17994006ce946908abe27ba3313b9",
+      "size": 1115913
     },
     {
       "path": "mods/trashslot-neoforge-1.21.1-21.1.11.jar",
@@ -1079,10 +1307,10 @@
       "size": 48947
     },
     {
-      "path": "mods/ultimatewinter-announcement-1.9.0.jar",
-      "sha256": "93216d108d768efb3c747d17f1d0cad4a399833f9d1079f2aecc6bad72075ee5",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/ultimatewinter-announcement-1.9.0.jar",
-      "size": 24146682
+      "path": "mods/ultimatewinter-announcement-1.10.0.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.10.0/ultimatewinter-announcement-1.10.0.jar",
+      "sha256": "fc12cef779e44bfb79e4d5c07b98672d80792bdad381a7df0a56ce63ac35e942",
+      "size": 33776897
     },
     {
       "path": "mods/veinminer-neoforge-2.14.0+1.21.1.jar",
@@ -1095,6 +1323,24 @@
       "sha256": "63116a4d21bd57221482d971dd85822f7c723c210b60411670cdb0aa26873cac",
       "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
       "size": 4918442
+    },
+    {
+      "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
+      "url": "https://cdn.modrinth.com/data/AtB5mHky/versions/uWr2aTW9/watut-neoforge-1.21.0-1.2.7.jar",
+      "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c",
+      "size": 432269
+    },
+    {
+      "path": "mods/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/A5I6bbOi/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+      "sha256": "f24f8bf4282c67f0cb9278e92264d801f7ccd4eafd7a76be1b836f525ec190a1",
+      "size": 1773645
+    },
+    {
+      "path": "mods/wavify-1.5.0-1.21.1-neo.jar",
+      "url": "https://cdn.modrinth.com/data/yTjEgNSm/versions/K2vDjnTn/wavify-1.5.0-1.21.1-neo.jar",
+      "sha256": "d834b89a034467dc9e87cbf82c346188f3a9a31cc95e6f9675dccfc7f1aca780",
+      "size": 1771957
     },
     {
       "path": "mods/waystones-neoforge-1.21.1-21.1.47.jar",
@@ -1121,10 +1367,10 @@
       "size": 10382969
     },
     {
-      "path": "mods/wintershop-1.9.0.jar",
-      "sha256": "e3c15f4a9c9cf3de1e001d340d36094eedbca0c9f9e8ec0f5fe33b2f752cd773",
-      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.9.0/wintershop-1.9.0.jar",
-      "size": 3623591
+      "path": "mods/wintershop-1.10.0.jar",
+      "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v1.10.0/wintershop-1.10.0.jar",
+      "sha256": "d4b7f917a50bf1c36865b2e4bbce4c2b06a4e9d2744bc2f1cf38c51fdfb1f985",
+      "size": 3623738
     },
     {
       "path": "mods/xaerominimap-neoforge-1.21.1-26.6.0.jar",
@@ -1157,16 +1403,46 @@
       "size": 18664
     },
     {
+      "path": "resourcepacks/Brays Better 3D Bow v1.0.2.zip",
+      "url": "https://cdn.modrinth.com/data/GY1qsy2O/versions/zBDLigMV/Brays%20Better%203D%20Bow%20v1.0.2.zip",
+      "sha256": "268bdbd5733833e0fe3dcc3935614af8f31aa54a6c7ab628ad3301dbd1f5ccfe",
+      "size": 222700
+    },
+    {
+      "path": "resourcepacks/Brush & Juice.zip",
+      "url": "https://cdn.modrinth.com/data/ulXVKXEC/versions/ifftiiBx/Brush%20%26%20Juice.zip",
+      "sha256": "712462705f7dcf3d7753243eafb797f665240b024d8ecc668d41c9bded978fe6",
+      "size": 581552
+    },
+    {
+      "path": "resourcepacks/Enhanced Shulkers x Fresh Animations.zip",
+      "url": "https://cdn.modrinth.com/data/SWJC4o8x/versions/KrBSJO6v/Enhanced%20Shulkers%20x%20Fresh%20Animations.zip",
+      "sha256": "ebd4400917cb4363f1fdd26653cca7cc8ce8abfa9c7f3a8ef4a11e63bb8c9868",
+      "size": 1043188
+    },
+    {
       "path": "resourcepacks/FA+All_Extensions-v1.10.1.zip",
       "sha256": "10bcd8cfec9c70694ceaf37ec52e4b69f3a9b2fcab2ba67f202d6cbfcb7a38c9",
       "url": "https://cdn.modrinth.com/data/YAVTU8mK/versions/zphVu6Oe/FA%2BAll_Extensions-v1.10.1.zip",
       "size": 548952
     },
     {
+      "path": "resourcepacks/FA+Emissive labPBR.zip",
+      "url": "https://cdn.modrinth.com/data/HqAFMiqr/versions/2mBWNJGn/FA%2BEmissive%20labPBR.zip",
+      "sha256": "fef38e41bdeb6cae513b8d1897793884715e2ab81542fee1f5b8592ce0e8e141",
+      "size": 76006
+    },
+    {
       "path": "resourcepacks/FA+Player-v1.1.zip",
       "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
       "size": 110203,
       "url": "https://edge.forgecdn.net/files/8245/230/FA%2BPlayer-v1.1.zip"
+    },
+    {
+      "path": "resourcepacks/Fancy Crops v1.3.zip",
+      "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip",
+      "sha256": "0c26af02ec87d523e195cab9638391febbc0ce39bff3a8978d44b88e28771755",
+      "size": 92779
     },
     {
       "path": "resourcepacks/Fantasy-3D-Tools-v1.3.zip",
@@ -1193,10 +1469,46 @@
       "size": 619427
     },
     {
+      "path": "resourcepacks/Fyoncle's 3D Trims.zip",
+      "url": "https://cdn.modrinth.com/data/Ik3Z3RFx/versions/G6jdCgwE/Fyoncle%27s%203D%20Trims.zip",
+      "sha256": "bd0d69e65c85be57e5c87fcce28d2130a6dca9f93ff5ea155cd25e2b9975a56f",
+      "size": 208306
+    },
+    {
+      "path": "resourcepacks/HyperPunchy-v2.8.zip",
+      "url": "https://cdn.modrinth.com/data/NVBMhec4/versions/kZtBCHN5/HyperPunchy-v2.8.zip",
+      "sha256": "96f625f4dc908a95a46fde97cc4973966219b6170cd488cce12ce101857ef2a3",
+      "size": 1171220
+    },
+    {
+      "path": "resourcepacks/Mace Fusion 3.zip",
+      "url": "https://cdn.modrinth.com/data/8262nqZo/versions/B4BQ5ie2/Mace%20Fusion%203.zip",
+      "sha256": "9475ae5e0a266ef5f3bdd9aff5403485b54423fe86685a85615bdee6e43f0a31",
+      "size": 4308
+    },
+    {
       "path": "resourcepacks/McAlive_Leaves.zip",
       "sha256": "114c4b4544a6e59b2b22deccd1e6a99ba0802888f59e6eb45dd989cb1f210890",
       "url": "https://cdn.modrinth.com/data/A0nWCG0X/versions/ZoyS9spt/McAlive_Leaves.zip",
       "size": 24207
+    },
+    {
+      "path": "resourcepacks/Prettier-Horses-1.4.1(Fresh-Animations).zip",
+      "url": "https://cdn.modrinth.com/data/Ov4CTV3r/versions/7bZx5YwB/Prettier-Horses-1.4.1%28Fresh-Animations%29.zip",
+      "sha256": "4da40c540243c3538d59bcbf742d8f12771883a3f3eef32a8b90354920666fd9",
+      "size": 457987
+    },
+    {
+      "path": "resourcepacks/Refined Buckets 3.0.zip",
+      "url": "https://cdn.modrinth.com/data/l2nl8HQJ/versions/3xfWCDi5/Refined%20Buckets%203.0.zip",
+      "sha256": "57b75edd25d2f2e275813c42c9c97ed610d16000af64871a728e35796667ca45",
+      "size": 1468854
+    },
+    {
+      "path": "resourcepacks/Trident Fusion 3.1.zip",
+      "url": "https://cdn.modrinth.com/data/ojdqgkQK/versions/DsiEDmau/Trident%20Fusion%203.1.zip",
+      "sha256": "20d40725fddda98504266304af991a4b5d5b0bf7085d4725eea254773fe27d07",
+      "size": 20982
     },
     {
       "path": "resourcepacks/Ultimate-Winter-Snow-Covered-Grass.zip",
@@ -1215,6 +1527,30 @@
       "sha256": "af4faca217fa1813760778b2f89f61552d7404f318e80693c1aaa4d3753eceaa",
       "url": "https://cdn.modrinth.com/data/uBBepXuH/versions/DJYfk4Ya/animated-items-1_21-1%20-%201_4_2.zip",
       "size": 644592
+    },
+    {
+      "path": "resourcepacks/boss-refreshed-v2.zip",
+      "url": "https://cdn.modrinth.com/data/ZbZNRA1g/versions/YtkUXFnb/boss-refreshed-v2.zip",
+      "sha256": "c346187f0bffc524e08622be53c8eb60333df993c6390e2568a1b05897d0d65d",
+      "size": 238037
+    },
+    {
+      "path": "resourcepacks/golems-refreshed-fa-v2.1.zip",
+      "url": "https://cdn.modrinth.com/data/hrmO5YH3/versions/x198Pgd4/golems-refreshed-fa-v2.1.zip",
+      "sha256": "6faad4a859a969d7624e92570f4c52b5b4c23736ffc30526e544f8cc9b209e76",
+      "size": 544126
+    },
+    {
+      "path": "resourcepacks/rainbows-foliage-polytone-edition-v2.2.zip",
+      "url": "https://cdn.modrinth.com/data/bY2CaVIh/versions/JQtvC8uB/rainbows-foliage-polytone-edition-v2.2.zip",
+      "sha256": "c8c9292659d9fe4f8929895b202d13ed4a1063874b6de6524ed038675a03f4a0",
+      "size": 4182799
+    },
+    {
+      "path": "resourcepacks/§d§lGlowy Nether Portals.zip",
+      "url": "https://cdn.modrinth.com/data/k7um3II4/versions/bbL23zQU/%C2%A7d%C2%A7lGlowy%20Nether%20Portals.zip",
+      "sha256": "23ea3891fd6259fd64c22faafd0d49e3b24641f02b9013002a6fe94ab671f37e",
+      "size": 274561
     },
     {
       "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
@@ -1248,9 +1584,9 @@
     }
   ],
   "launcher": {
-    "revision": 17,
-    "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v0.0.17/DillonWinterClient-17.exe",
-    "sha256": "d72eade4f0c812f98ff4bd931c1f81fb2ece85ed8c97798093b490cd85a0e48c"
+    "revision": 18,
+    "url": "https://github.com/SmarshMello/Dillon-Ultimate-Winter-Releases/releases/download/v0.0.18/DillonWinterClient-18.exe",
+    "sha256": "d22fe5f7a4df623d9e643f7d6cc3c02de54296616f207ae0fb3a410babcf0dbf"
   },
   "server": "schmidt-nan.tun.ply.gg:4413",
   "resourcePackOrder": [
@@ -1264,7 +1600,23 @@
     "file/3D Items-Vanillaism-1.21.1.zip",
     "file/Fantasy-3D-Tools-v1.3.zip",
     "file/Ultimate-Winter-Snow-Covered-Grass.zip",
-    "file/Villagers Speak.zip"
+    "file/Villagers Speak.zip",
+    "file/FA+Player-v1.1.zip",
+    "file/Brush & Juice.zip",
+    "file/Fancy Crops v1.3.zip",
+    "file/Refined Buckets 3.0.zip",
+    "file/§d§lGlowy Nether Portals.zip",
+    "file/FA+Emissive labPBR.zip",
+    "file/Prettier-Horses-1.4.1(Fresh-Animations).zip",
+    "file/golems-refreshed-fa-v2.1.zip",
+    "file/Enhanced Shulkers x Fresh Animations.zip",
+    "file/boss-refreshed-v2.zip",
+    "file/Mace Fusion 3.zip",
+    "file/Trident Fusion 3.1.zip",
+    "file/HyperPunchy-v2.8.zip",
+    "file/rainbows-foliage-polytone-edition-v2.2.zip",
+    "file/Fyoncle's 3D Trims.zip",
+    "file/Brays Better 3D Bow v1.0.2.zip"
   ],
   "optionalResourcePacks": [],
   "ownerProfile": {
@@ -1349,7 +1701,9 @@
     "mods/ultimatewinter-announcement-1.8.0.jar",
     "mods/ultimatewinter-announcement-1.8.1.jar",
     "mods/ultimatewinter-announcement-1.8.2.jar",
+    "mods/ultimatewinter-announcement-1.9.0.jar",
     "mods/wintershop-1.8.0.jar",
-    "mods/wintershop-1.8.2.jar"
+    "mods/wintershop-1.8.2.jar",
+    "mods/wintershop-1.9.0.jar"
   ]
 }
